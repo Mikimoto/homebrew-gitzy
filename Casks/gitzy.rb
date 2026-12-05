@@ -1,7 +1,7 @@
 cask "gitzy" do
   # Both values are printed by Gitzy's scripts/release.sh at the end of a full run.
-  version "0.4.1"
-  sha256 "ba79d81dbb57ce7f95c46495db2a0c963d8bbc6b7600e31f90e6ef506d2632ed"
+  version "0.4.2"
+  sha256 "dac09477a1c3d7d397132863e56b0b7f5017a306c9de7405697e7915ccbae1b5"
 
   url "https://github.com/Mikimoto/homebrew-gitzy/releases/download/v#{version}/Gitzy-#{version}.dmg"
   name "Gitzy"
